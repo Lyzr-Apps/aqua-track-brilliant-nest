@@ -1,0 +1,59 @@
+{
+  "agent_name": "Hydration Coach Agent",
+  "agent_id": "696946b39ea90559bbf3d7b4",
+  "agent_purpose": "assistant",
+  "description": "Returns personalized hydration coaching responses with tips, encouragement, and optional hydration facts",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "response_text": "string",
+      "tips": [
+        "string"
+      ],
+      "encouragement": "string",
+      "hydration_fact": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response_text": "Great job reaching 60% of your daily hydration goal! Staying mindful of your water intake is key to hitting 100%. Incorporating simple reminders and making hydration part of your routine can help you stay on track.",
+      "tips": [
+        "Set hourly reminders on your phone or smartwatch to take a few sips.",
+        "Keep a water bottle within sight\u2014visual cues are powerful!",
+        "Pair drinking water with daily activities, like before meals or after using the restroom."
+      ],
+      "encouragement": "You're well on your way to reaching your hydration target! Every sip gets you closer\u2014keep up the great work!",
+      "hydration_fact": "Even mild dehydration can affect your mood and energy levels, so staying consistent with water intake helps you feel your best throughout the day."
+    },
+    "metadata": {
+      "agent_name": "Hydration Coach Agent",
+      "timestamp": "2024-06-14T13:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T19:58:37.464963",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "response_text": "Great job reaching 60% of your daily hydration goal! Staying mindful of your water intake is key to hitting 100%. Incorporating simple reminders and making hydration part of your routine can help you stay on track.",
+      "tips": [
+        "Set hourly reminders on your phone or smartwatch to take a few sips.",
+        "Keep a water bottle within sight\u2014visual cues are powerful!",
+        "Pair drinking water with daily activities, like before meals or after using the restroom."
+      ],
+      "encouragement": "You're well on your way to reaching your hydration target! Every sip gets you closer\u2014keep up the great work!",
+      "hydration_fact": "Even mild dehydration can affect your mood and energy levels, so staying consistent with water intake helps you feel your best throughout the day."
+    },
+    "metadata": {
+      "agent_name": "Hydration Coach Agent",
+      "timestamp": "2024-06-14T13:00:00Z"
+    }
+  },
+  "test_passed": true
+}

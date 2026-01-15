@@ -1,0 +1,69 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "hydration_coach_agent",
+        "type": "Agent",
+        "label": "Hydration Coach Agent",
+        "nodeCategory": "agent",
+        "position": { "x": 400, "y": 200 },
+        "data": {
+          "agent_id": "696946b39ea90559bbf3d7b4",
+          "agent_name": "Hydration Coach Agent",
+          "description": "Provides personalized hydration tips, answers water intake questions, offers encouragement based on user progress, and helps users understand their hydration needs",
+          "model": "gpt-4.1",
+          "provider": "openai",
+          "temperature": 0.6,
+          "top_p": 0.95
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Coach Response",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "hydration_coach_agent",
+        "id": "edge_input_to_coach"
+      },
+      {
+        "source": "hydration_coach_agent",
+        "target": "response_output",
+        "id": "edge_coach_to_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "696946b39ea90559bbf3d7b4",
+      "name": "Hydration Coach Agent",
+      "type": "Single",
+      "description": "Provides personalized hydration tips, answers water intake questions, offers encouragement based on user progress, and helps users understand their hydration needs",
+      "role": "Personal Hydration Coach and Wellness Advisor",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "trigger": "Ask Coach button on Dashboard",
+      "tools": [],
+      "managed_agents": []
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-15T00:00:00Z",
+    "workflow_type": "single_agent",
+    "total_agents": 1
+  }
+}
